@@ -23,10 +23,10 @@ O projeto é uma iniciativa vinculada ao **Comitê Institucional de Gênero e Se
 
 ```text
 mapa-cigs/
-├── assets/             # Identidade visual e recursos gráficos do projeto
-├── dados/              # Planilha e/ou dados estruturados utilizados pelo mapa
-├── docs/               # Arquivos do site e do mapa interativo (GitHub Pages)
-├── documentacao/       # Critérios, metodologia e orientações de atualização
+├── assets/             # Identidade visual do CIGS (logotipos em PNG e SVG)
+├── dados/              # Informações públicas e institucionais dos serviços (lugares.csv)
+├── docs/               # Site e mapa interativo (publicado via GitHub Pages)
+├── documentacao/       # Critérios, metodologia e orientações de atualização e publicação
 └── README.md
 ```
 
@@ -42,7 +42,7 @@ Sempre que possível, cada registro deve conter:
 - Categoria ou tipo de atendimento;
 - Público atendido e descrição objetiva dos serviços;
 - Endereço ou área de atendimento;
-- Telefone, e-mail ou outro canal oficial de contato;
+- Canal oficial de contato institucional (telefone, e-mail ou rede social), apenas quando divulgado publicamente pela própria instituição;
 - Horário de funcionamento, quando divulgado;
 - Link da fonte consultada e data da última verificação.
 
@@ -53,6 +53,13 @@ Não publicar dados pessoais, contatos privados ou informações sensíveis. Pri
 Informações sobre serviços, endereços, horários e contatos podem mudar. Antes de uma atualização, recomenda-se conferir os dados diretamente nos canais oficiais e registrar a data da verificação.
 
 O mapa é uma ferramenta informativa e não substitui os canais oficiais de atendimento, os serviços de emergência ou a orientação de profissionais e instituições competentes.
+
+## Documentação
+
+- [Critérios de inclusão](./documentacao/criterios-de-inclusao.md)
+- [Metodologia](./documentacao/metodologia.md)
+- [Como atualizar o mapa](./documentacao/como-atualizar.md)
+- [Como publicar no GitHub Pages](./documentacao/publicacao-github-pages.md)
 
 ## Sobre
 

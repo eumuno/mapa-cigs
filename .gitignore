@@ -1,0 +1,21 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários de editores e do Office
+*~
+~$*
+.~lock.*
+*.swp
+.vscode/
+.idea/
+
+# Planilhas de trabalho: o levantamento original pode conter contatos que não devem ser publicados.
+# Os dados públicos do mapa ficam em dados/lugares.csv.
+*.xlsx
+*.xls
+*.ods
+
+# Pasta para rascunhos locais que não vão para o repositório
+privado/

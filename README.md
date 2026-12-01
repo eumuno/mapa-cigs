@@ -59,7 +59,6 @@ O mapa é uma ferramenta informativa e não substitui os canais oficiais de aten
 - [Critérios de inclusão](./documentacao/criterios-de-inclusao.md)
 - [Metodologia](./documentacao/metodologia.md)
 - [Como atualizar o mapa](./documentacao/como-atualizar.md)
-- [Como publicar no GitHub Pages](./documentacao/publicacao-github-pages.md)
 
 ## Sobre
 

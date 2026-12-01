@@ -1,4 +1,4 @@
-# [Mapa da Rede de Apoio — CIGS | UNIPAMPA Alegrete](./docs/index.html)
+# [Mapa da Rede de Apoio — CIGS | UNIPAMPA Alegrete](https://eumuno.github.io/mapa-cigs/)
 
 Mapa interativo de serviços, órgãos públicos e organizações da sociedade civil que oferecem acolhimento, orientação, atendimento ou apoio a mulheres e à população LGBTQIAPN+ em **Alegrete, Rio Grande do Sul**.
 
@@ -15,7 +15,7 @@ O projeto é uma iniciativa vinculada ao **Comitê Institucional de Gênero e Se
 
 ## Acesso ao mapa
 
-**Mapa interativo:** [acessar o mapa](./docs/index.html)
+**Mapa interativo:** [acessar o mapa](https://eumuno.github.io/mapa-cigs/)
 
 > O link acima ficará disponível enquanto a versão do mapa estiver publicada. Para manutenções, a página será desativada temporariamente.
 
